@@ -1,0 +1,1590 @@
+$comment
+	File created using the following command:
+		vcd file TESTE_PRODUTO.msim.vcd -direction
+$end
+$date
+	Thu Apr 16 14:49:26 2026
+$end
+$version
+	Questa Intel Starter FPGA Edition Version 2024.3
+$end
+$timescale
+	1ps
+$end
+
+$scope module execucao_produto_vlg_vec_tst $end
+$var reg 1 ! clk $end
+$var reg 16 " data1 [15:0] $end
+$var reg 16 # luts1 [15:0] $end
+$var reg 1 $ on $end
+$var reg 1 % reset $end
+$var wire 1 & result1 [31] $end
+$var wire 1 ' result1 [30] $end
+$var wire 1 ( result1 [29] $end
+$var wire 1 ) result1 [28] $end
+$var wire 1 * result1 [27] $end
+$var wire 1 + result1 [26] $end
+$var wire 1 , result1 [25] $end
+$var wire 1 - result1 [24] $end
+$var wire 1 . result1 [23] $end
+$var wire 1 / result1 [22] $end
+$var wire 1 0 result1 [21] $end
+$var wire 1 1 result1 [20] $end
+$var wire 1 2 result1 [19] $end
+$var wire 1 3 result1 [18] $end
+$var wire 1 4 result1 [17] $end
+$var wire 1 5 result1 [16] $end
+$var wire 1 6 result1 [15] $end
+$var wire 1 7 result1 [14] $end
+$var wire 1 8 result1 [13] $end
+$var wire 1 9 result1 [12] $end
+$var wire 1 : result1 [11] $end
+$var wire 1 ; result1 [10] $end
+$var wire 1 < result1 [9] $end
+$var wire 1 = result1 [8] $end
+$var wire 1 > result1 [7] $end
+$var wire 1 ? result1 [6] $end
+$var wire 1 @ result1 [5] $end
+$var wire 1 A result1 [4] $end
+$var wire 1 B result1 [3] $end
+$var wire 1 C result1 [2] $end
+$var wire 1 D result1 [1] $end
+$var wire 1 E result1 [0] $end
+
+$scope module i1 $end
+$var wire 1 F gnd $end
+$var wire 1 G vcc $end
+$var wire 1 H unknown $end
+$var tri1 1 I devclrn $end
+$var tri1 1 J devpor $end
+$var tri1 1 K devoe $end
+$var wire 1 L inst|u_mult|auto_generated|mac_out2~0 $end
+$var wire 1 M inst|u_mult|auto_generated|mac_out2~1 $end
+$var wire 1 N inst|u_mult|auto_generated|mac_out2~2 $end
+$var wire 1 O inst|u_mult|auto_generated|mac_out2~3 $end
+$var wire 1 P result1[31]~output_o $end
+$var wire 1 Q result1[30]~output_o $end
+$var wire 1 R result1[29]~output_o $end
+$var wire 1 S result1[28]~output_o $end
+$var wire 1 T result1[27]~output_o $end
+$var wire 1 U result1[26]~output_o $end
+$var wire 1 V result1[25]~output_o $end
+$var wire 1 W result1[24]~output_o $end
+$var wire 1 X result1[23]~output_o $end
+$var wire 1 Y result1[22]~output_o $end
+$var wire 1 Z result1[21]~output_o $end
+$var wire 1 [ result1[20]~output_o $end
+$var wire 1 \ result1[19]~output_o $end
+$var wire 1 ] result1[18]~output_o $end
+$var wire 1 ^ result1[17]~output_o $end
+$var wire 1 _ result1[16]~output_o $end
+$var wire 1 ` result1[15]~output_o $end
+$var wire 1 a result1[14]~output_o $end
+$var wire 1 b result1[13]~output_o $end
+$var wire 1 c result1[12]~output_o $end
+$var wire 1 d result1[11]~output_o $end
+$var wire 1 e result1[10]~output_o $end
+$var wire 1 f result1[9]~output_o $end
+$var wire 1 g result1[8]~output_o $end
+$var wire 1 h result1[7]~output_o $end
+$var wire 1 i result1[6]~output_o $end
+$var wire 1 j result1[5]~output_o $end
+$var wire 1 k result1[4]~output_o $end
+$var wire 1 l result1[3]~output_o $end
+$var wire 1 m result1[2]~output_o $end
+$var wire 1 n result1[1]~output_o $end
+$var wire 1 o result1[0]~output_o $end
+$var wire 1 p clk~input_o $end
+$var wire 1 q reset~input_o $end
+$var wire 1 r on~input_o $end
+$var wire 1 s inst|mult_clken~combout $end
+$var wire 1 t data1[0]~input_o $end
+$var wire 1 u data1[1]~input_o $end
+$var wire 1 v data1[2]~input_o $end
+$var wire 1 w data1[3]~input_o $end
+$var wire 1 x data1[4]~input_o $end
+$var wire 1 y data1[5]~input_o $end
+$var wire 1 z data1[6]~input_o $end
+$var wire 1 { data1[7]~input_o $end
+$var wire 1 | data1[8]~input_o $end
+$var wire 1 } data1[9]~input_o $end
+$var wire 1 ~ data1[10]~input_o $end
+$var wire 1 !! data1[11]~input_o $end
+$var wire 1 "! data1[12]~input_o $end
+$var wire 1 #! data1[13]~input_o $end
+$var wire 1 $! data1[14]~input_o $end
+$var wire 1 %! data1[15]~input_o $end
+$var wire 1 &! luts1[0]~input_o $end
+$var wire 1 '! luts1[1]~input_o $end
+$var wire 1 (! luts1[2]~input_o $end
+$var wire 1 )! luts1[3]~input_o $end
+$var wire 1 *! luts1[4]~input_o $end
+$var wire 1 +! luts1[5]~input_o $end
+$var wire 1 ,! luts1[6]~input_o $end
+$var wire 1 -! luts1[7]~input_o $end
+$var wire 1 .! luts1[8]~input_o $end
+$var wire 1 /! luts1[9]~input_o $end
+$var wire 1 0! luts1[10]~input_o $end
+$var wire 1 1! luts1[11]~input_o $end
+$var wire 1 2! luts1[12]~input_o $end
+$var wire 1 3! luts1[13]~input_o $end
+$var wire 1 4! luts1[14]~input_o $end
+$var wire 1 5! luts1[15]~input_o $end
+$var wire 1 6! inst|u_mult|auto_generated|mac_mult1~dataout $end
+$var wire 1 7! inst|u_mult|auto_generated|mac_mult1~DATAOUT1 $end
+$var wire 1 8! inst|u_mult|auto_generated|mac_mult1~DATAOUT2 $end
+$var wire 1 9! inst|u_mult|auto_generated|mac_mult1~DATAOUT3 $end
+$var wire 1 :! inst|u_mult|auto_generated|mac_mult1~DATAOUT4 $end
+$var wire 1 ;! inst|u_mult|auto_generated|mac_mult1~DATAOUT5 $end
+$var wire 1 <! inst|u_mult|auto_generated|mac_mult1~DATAOUT6 $end
+$var wire 1 =! inst|u_mult|auto_generated|mac_mult1~DATAOUT7 $end
+$var wire 1 >! inst|u_mult|auto_generated|mac_mult1~DATAOUT8 $end
+$var wire 1 ?! inst|u_mult|auto_generated|mac_mult1~DATAOUT9 $end
+$var wire 1 @! inst|u_mult|auto_generated|mac_mult1~DATAOUT10 $end
+$var wire 1 A! inst|u_mult|auto_generated|mac_mult1~DATAOUT11 $end
+$var wire 1 B! inst|u_mult|auto_generated|mac_mult1~DATAOUT12 $end
+$var wire 1 C! inst|u_mult|auto_generated|mac_mult1~DATAOUT13 $end
+$var wire 1 D! inst|u_mult|auto_generated|mac_mult1~DATAOUT14 $end
+$var wire 1 E! inst|u_mult|auto_generated|mac_mult1~DATAOUT15 $end
+$var wire 1 F! inst|u_mult|auto_generated|mac_mult1~DATAOUT16 $end
+$var wire 1 G! inst|u_mult|auto_generated|mac_mult1~DATAOUT17 $end
+$var wire 1 H! inst|u_mult|auto_generated|mac_mult1~DATAOUT18 $end
+$var wire 1 I! inst|u_mult|auto_generated|mac_mult1~DATAOUT19 $end
+$var wire 1 J! inst|u_mult|auto_generated|mac_mult1~DATAOUT20 $end
+$var wire 1 K! inst|u_mult|auto_generated|mac_mult1~DATAOUT21 $end
+$var wire 1 L! inst|u_mult|auto_generated|mac_mult1~DATAOUT22 $end
+$var wire 1 M! inst|u_mult|auto_generated|mac_mult1~DATAOUT23 $end
+$var wire 1 N! inst|u_mult|auto_generated|mac_mult1~DATAOUT24 $end
+$var wire 1 O! inst|u_mult|auto_generated|mac_mult1~DATAOUT25 $end
+$var wire 1 P! inst|u_mult|auto_generated|mac_mult1~DATAOUT26 $end
+$var wire 1 Q! inst|u_mult|auto_generated|mac_mult1~DATAOUT27 $end
+$var wire 1 R! inst|u_mult|auto_generated|mac_mult1~DATAOUT28 $end
+$var wire 1 S! inst|u_mult|auto_generated|mac_mult1~DATAOUT29 $end
+$var wire 1 T! inst|u_mult|auto_generated|mac_mult1~DATAOUT30 $end
+$var wire 1 U! inst|u_mult|auto_generated|mac_mult1~DATAOUT31 $end
+$var wire 1 V! inst|u_mult|auto_generated|mac_mult1~0 $end
+$var wire 1 W! inst|u_mult|auto_generated|mac_mult1~1 $end
+$var wire 1 X! inst|u_mult|auto_generated|mac_mult1~2 $end
+$var wire 1 Y! inst|u_mult|auto_generated|mac_mult1~3 $end
+$var wire 1 Z! inst|u_mult|auto_generated|result [31] $end
+$var wire 1 [! inst|u_mult|auto_generated|result [30] $end
+$var wire 1 \! inst|u_mult|auto_generated|result [29] $end
+$var wire 1 ]! inst|u_mult|auto_generated|result [28] $end
+$var wire 1 ^! inst|u_mult|auto_generated|result [27] $end
+$var wire 1 _! inst|u_mult|auto_generated|result [26] $end
+$var wire 1 `! inst|u_mult|auto_generated|result [25] $end
+$var wire 1 a! inst|u_mult|auto_generated|result [24] $end
+$var wire 1 b! inst|u_mult|auto_generated|result [23] $end
+$var wire 1 c! inst|u_mult|auto_generated|result [22] $end
+$var wire 1 d! inst|u_mult|auto_generated|result [21] $end
+$var wire 1 e! inst|u_mult|auto_generated|result [20] $end
+$var wire 1 f! inst|u_mult|auto_generated|result [19] $end
+$var wire 1 g! inst|u_mult|auto_generated|result [18] $end
+$var wire 1 h! inst|u_mult|auto_generated|result [17] $end
+$var wire 1 i! inst|u_mult|auto_generated|result [16] $end
+$var wire 1 j! inst|u_mult|auto_generated|result [15] $end
+$var wire 1 k! inst|u_mult|auto_generated|result [14] $end
+$var wire 1 l! inst|u_mult|auto_generated|result [13] $end
+$var wire 1 m! inst|u_mult|auto_generated|result [12] $end
+$var wire 1 n! inst|u_mult|auto_generated|result [11] $end
+$var wire 1 o! inst|u_mult|auto_generated|result [10] $end
+$var wire 1 p! inst|u_mult|auto_generated|result [9] $end
+$var wire 1 q! inst|u_mult|auto_generated|result [8] $end
+$var wire 1 r! inst|u_mult|auto_generated|result [7] $end
+$var wire 1 s! inst|u_mult|auto_generated|result [6] $end
+$var wire 1 t! inst|u_mult|auto_generated|result [5] $end
+$var wire 1 u! inst|u_mult|auto_generated|result [4] $end
+$var wire 1 v! inst|u_mult|auto_generated|result [3] $end
+$var wire 1 w! inst|u_mult|auto_generated|result [2] $end
+$var wire 1 x! inst|u_mult|auto_generated|result [1] $end
+$var wire 1 y! inst|u_mult|auto_generated|result [0] $end
+$var wire 1 z! inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [35] $end
+$var wire 1 {! inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [34] $end
+$var wire 1 |! inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [33] $end
+$var wire 1 }! inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [32] $end
+$var wire 1 ~! inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [31] $end
+$var wire 1 !" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [30] $end
+$var wire 1 "" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [29] $end
+$var wire 1 #" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [28] $end
+$var wire 1 $" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [27] $end
+$var wire 1 %" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [26] $end
+$var wire 1 &" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [25] $end
+$var wire 1 '" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [24] $end
+$var wire 1 (" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [23] $end
+$var wire 1 )" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [22] $end
+$var wire 1 *" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [21] $end
+$var wire 1 +" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [20] $end
+$var wire 1 ," inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [19] $end
+$var wire 1 -" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [18] $end
+$var wire 1 ." inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [17] $end
+$var wire 1 /" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [16] $end
+$var wire 1 0" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [15] $end
+$var wire 1 1" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [14] $end
+$var wire 1 2" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [13] $end
+$var wire 1 3" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [12] $end
+$var wire 1 4" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [11] $end
+$var wire 1 5" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [10] $end
+$var wire 1 6" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [9] $end
+$var wire 1 7" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [8] $end
+$var wire 1 8" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [7] $end
+$var wire 1 9" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [6] $end
+$var wire 1 :" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [5] $end
+$var wire 1 ;" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [4] $end
+$var wire 1 <" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [3] $end
+$var wire 1 =" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [2] $end
+$var wire 1 >" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [1] $end
+$var wire 1 ?" inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [0] $end
+$var wire 1 @" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [35] $end
+$var wire 1 A" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [34] $end
+$var wire 1 B" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [33] $end
+$var wire 1 C" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [32] $end
+$var wire 1 D" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [31] $end
+$var wire 1 E" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [30] $end
+$var wire 1 F" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [29] $end
+$var wire 1 G" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [28] $end
+$var wire 1 H" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [27] $end
+$var wire 1 I" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [26] $end
+$var wire 1 J" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [25] $end
+$var wire 1 K" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [24] $end
+$var wire 1 L" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [23] $end
+$var wire 1 M" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [22] $end
+$var wire 1 N" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [21] $end
+$var wire 1 O" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [20] $end
+$var wire 1 P" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [19] $end
+$var wire 1 Q" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [18] $end
+$var wire 1 R" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [17] $end
+$var wire 1 S" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [16] $end
+$var wire 1 T" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [15] $end
+$var wire 1 U" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [14] $end
+$var wire 1 V" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [13] $end
+$var wire 1 W" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [12] $end
+$var wire 1 X" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [11] $end
+$var wire 1 Y" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [10] $end
+$var wire 1 Z" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [9] $end
+$var wire 1 [" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [8] $end
+$var wire 1 \" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [7] $end
+$var wire 1 ]" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [6] $end
+$var wire 1 ^" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [5] $end
+$var wire 1 _" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [4] $end
+$var wire 1 `" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [3] $end
+$var wire 1 a" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [2] $end
+$var wire 1 b" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [1] $end
+$var wire 1 c" inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+b100 "
+b11 #
+1$
+1%
+xE
+xD
+xC
+xB
+xA
+x@
+x?
+x>
+x=
+x<
+x;
+x:
+x9
+x8
+x7
+x6
+x5
+x4
+x3
+x2
+x1
+x0
+x/
+x.
+x-
+x,
+x+
+x*
+x)
+x(
+x'
+x&
+0F
+1G
+xH
+1I
+1J
+1K
+xL
+xM
+xN
+xO
+xP
+xQ
+xR
+xS
+xT
+xU
+xV
+xW
+xX
+xY
+xZ
+x[
+x\
+x]
+x^
+x_
+x`
+xa
+xb
+xc
+xd
+xe
+xf
+xg
+xh
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+0p
+1q
+1r
+xs
+0t
+0u
+1v
+0w
+0x
+0y
+0z
+0{
+0|
+0}
+0~
+0!!
+0"!
+0#!
+0$!
+0%!
+1&!
+1'!
+0(!
+0)!
+0*!
+0+!
+0,!
+0-!
+0.!
+0/!
+00!
+01!
+02!
+03!
+04!
+05!
+x6!
+x7!
+x8!
+x9!
+x:!
+x;!
+x<!
+x=!
+x>!
+x?!
+x@!
+xA!
+xB!
+xC!
+xD!
+xE!
+xF!
+xG!
+xH!
+xI!
+xJ!
+xK!
+xL!
+xM!
+xN!
+xO!
+xP!
+xQ!
+xR!
+xS!
+xT!
+xU!
+xV!
+xW!
+xX!
+xY!
+xy!
+xx!
+xw!
+xv!
+xu!
+xt!
+xs!
+xr!
+xq!
+xp!
+xo!
+xn!
+xm!
+xl!
+xk!
+xj!
+xi!
+xh!
+xg!
+xf!
+xe!
+xd!
+xc!
+xb!
+xa!
+x`!
+x_!
+x^!
+x]!
+x\!
+x[!
+xZ!
+x?"
+x>"
+x="
+x<"
+x;"
+x:"
+x9"
+x8"
+x7"
+x6"
+x5"
+x4"
+x3"
+x2"
+x1"
+x0"
+x/"
+x."
+x-"
+x,"
+x+"
+x*"
+x)"
+x("
+x'"
+x&"
+x%"
+x$"
+x#"
+x""
+x!"
+x~!
+x}!
+x|!
+x{!
+xz!
+xc"
+xb"
+xa"
+x`"
+x_"
+x^"
+x]"
+x\"
+x["
+xZ"
+xY"
+xX"
+xW"
+xV"
+xU"
+xT"
+xS"
+xR"
+xQ"
+xP"
+xO"
+xN"
+xM"
+xL"
+xK"
+xJ"
+xI"
+xH"
+xG"
+xF"
+xE"
+xD"
+xC"
+xB"
+xA"
+x@"
+$end
+#484
+0z!
+0{!
+0|!
+0}!
+0~!
+0!"
+0""
+0#"
+0$"
+0%"
+0&"
+0'"
+0("
+0)"
+0*"
+0+"
+0,"
+0-"
+0."
+0/"
+00"
+01"
+02"
+03"
+04"
+05"
+06"
+07"
+08"
+09"
+0:"
+0;"
+0<"
+0="
+0>"
+0?"
+0L
+0M
+0N
+0O
+0y!
+0x!
+0w!
+0v!
+0u!
+0t!
+0s!
+0r!
+0q!
+0p!
+0o!
+0n!
+0m!
+0l!
+0k!
+0j!
+0i!
+0h!
+0g!
+0f!
+0e!
+0d!
+0c!
+0b!
+0a!
+0`!
+0_!
+0^!
+0]!
+0\!
+0[!
+0Z!
+#4773
+0s
+#4824
+0W
+0-
+#4845
+0j
+0@
+#4879
+0o
+0E
+#4881
+0i
+0?
+#4910
+0\
+02
+#4949
+0^
+04
+#4970
+0n
+0D
+#5000
+1!
+#5052
+0m
+0C
+#5111
+0f
+0<
+#5122
+0_
+05
+#5123
+0X
+0.
+#5126
+0e
+0;
+#5220
+0c
+09
+#5223
+0[
+01
+#5268
+0S
+0)
+#5318
+0b
+08
+#5320
+0Y
+0/
+#5340
+0P
+0&
+#5341
+0V
+0,
+#5522
+0k
+0A
+#5609
+0]
+03
+#5655
+0g
+0=
+#5664
+0a
+07
+#5695
+0d
+0:
+#5700
+0l
+0B
+#5748
+0h
+0>
+#5764
+1p
+#5819
+0T
+0*
+#6133
+0R
+0(
+#6247
+0U
+0+
+#6542
+0`
+06
+#6641
+0Q
+0'
+#7658
+0Z
+00
+#8713
+0@"
+0A"
+0B"
+0C"
+0D"
+0E"
+0F"
+0G"
+0H"
+0I"
+0J"
+0K"
+0L"
+0M"
+0N"
+0O"
+0P"
+0Q"
+0R"
+0S"
+0T"
+0U"
+0V"
+0W"
+0X"
+0Y"
+0Z"
+0["
+1\"
+1]"
+0^"
+0_"
+0`"
+0a"
+0b"
+0c"
+0V!
+0W!
+0X!
+0Y!
+06!
+07!
+18!
+19!
+0:!
+0;!
+0<!
+0=!
+0>!
+0?!
+0@!
+0A!
+0B!
+0C!
+0D!
+0E!
+0F!
+0G!
+0H!
+0I!
+0J!
+0K!
+0L!
+0M!
+0N!
+0O!
+0P!
+0Q!
+0R!
+0S!
+0T!
+0U!
+#10000
+0!
+#10811
+0p
+#15000
+1!
+#15764
+1p
+#20000
+0!
+#20811
+0p
+#25000
+1!
+#25764
+1p
+#30000
+0!
+#30811
+0p
+#35000
+1!
+#35764
+1p
+#40000
+0!
+#40811
+0p
+#45000
+1!
+#45764
+1p
+#50000
+0!
+#50811
+0p
+#55000
+1!
+#55764
+1p
+#60000
+0!
+#60811
+0p
+#65000
+1!
+#65764
+1p
+#70000
+0!
+#70811
+0p
+#75000
+1!
+#75764
+1p
+#80000
+0!
+#80811
+0p
+#85000
+1!
+#85764
+1p
+#90000
+0!
+#90811
+0p
+#95000
+1!
+#95764
+1p
+#100000
+0!
+#100811
+0p
+#105000
+1!
+#105764
+1p
+#110000
+0!
+#110811
+0p
+#115000
+1!
+#115764
+1p
+#120000
+0!
+#120811
+0p
+#125000
+1!
+#125764
+1p
+#130000
+0!
+#130811
+0p
+#135000
+1!
+#135764
+1p
+#140000
+0!
+#140811
+0p
+#145000
+1!
+#145764
+1p
+#150000
+0%
+0!
+#150811
+0p
+#150812
+0q
+#155000
+1!
+#155764
+1p
+#155787
+1s
+#158125
+18"
+19"
+1w!
+1v!
+#160000
+0!
+#160811
+0p
+#162931
+1m
+1C
+#163562
+1l
+1B
+#165000
+1!
+#165764
+1p
+#170000
+0!
+#170811
+0p
+#175000
+1!
+#175764
+1p
+#180000
+0!
+#180811
+0p
+#185000
+1!
+#185764
+1p
+#190000
+0!
+#190811
+0p
+#195000
+1!
+#195764
+1p
+#200000
+0!
+#200811
+0p
+#205000
+1!
+#205764
+1p
+#210000
+0!
+#210811
+0p
+#215000
+1!
+#215764
+1p
+#220000
+0!
+#220811
+0p
+#225000
+1!
+#225764
+1p
+#230000
+0!
+#230811
+0p
+#235000
+1!
+#235764
+1p
+#240000
+0!
+#240811
+0p
+#245000
+1!
+#245764
+1p
+#250000
+0!
+#250811
+0p
+#255000
+1!
+#255764
+1p
+#260000
+0!
+#260811
+0p
+#265000
+1!
+#265764
+1p
+#270000
+0!
+#270811
+0p
+#275000
+1!
+#275764
+1p
+#280000
+0!
+#280811
+0p
+#285000
+1!
+#285764
+1p
+#290000
+0!
+#290811
+0p
+#295000
+1!
+#295764
+1p
+#300000
+0!
+#300811
+0p
+#305000
+1!
+#305764
+1p
+#310000
+0!
+#310811
+0p
+#315000
+1!
+#315764
+1p
+#320000
+0!
+#320811
+0p
+#325000
+1!
+#325764
+1p
+#330000
+0!
+#330811
+0p
+#335000
+1!
+#335764
+1p
+#340000
+0!
+#340811
+0p
+#345000
+1!
+#345764
+1p
+#350000
+0!
+#350811
+0p
+#355000
+1!
+#355764
+1p
+#360000
+0!
+#360811
+0p
+#365000
+1!
+#365764
+1p
+#370000
+0!
+#370811
+0p
+#375000
+1!
+#375764
+1p
+#380000
+0!
+#380811
+0p
+#385000
+1!
+#385764
+1p
+#390000
+0!
+#390811
+0p
+#395000
+1!
+#395764
+1p
+#400000
+0!
+#400811
+0p
+#405000
+1!
+#405764
+1p
+#410000
+0!
+#410811
+0p
+#415000
+1!
+#415764
+1p
+#420000
+0!
+#420811
+0p
+#425000
+1!
+#425764
+1p
+#430000
+0!
+#430811
+0p
+#435000
+1!
+#435764
+1p
+#440000
+0!
+#440811
+0p
+#445000
+1!
+#445764
+1p
+#450000
+0!
+#450811
+0p
+#455000
+1!
+#455764
+1p
+#460000
+0!
+#460811
+0p
+#465000
+1!
+#465764
+1p
+#470000
+0!
+#470811
+0p
+#475000
+1!
+#475764
+1p
+#480000
+0!
+#480811
+0p
+#485000
+1!
+#485764
+1p
+#490000
+0!
+#490811
+0p
+#495000
+1!
+#495764
+1p
+#500000
+0!
+#500811
+0p
+#505000
+1!
+#505764
+1p
+#510000
+0!
+#510811
+0p
+#515000
+1!
+#515764
+1p
+#520000
+0!
+#520811
+0p
+#525000
+1!
+#525764
+1p
+#530000
+0!
+#530811
+0p
+#535000
+1!
+#535764
+1p
+#540000
+0!
+#540811
+0p
+#545000
+1!
+#545764
+1p
+#550000
+0!
+#550811
+0p
+#555000
+1!
+#555764
+1p
+#560000
+0!
+#560811
+0p
+#565000
+1!
+#565764
+1p
+#570000
+0!
+#570811
+0p
+#575000
+1!
+#575764
+1p
+#580000
+0!
+#580811
+0p
+#585000
+1!
+#585764
+1p
+#590000
+0!
+#590811
+0p
+#595000
+1!
+#595764
+1p
+#600000
+0!
+#600811
+0p
+#605000
+1!
+#605764
+1p
+#610000
+0!
+#610811
+0p
+#615000
+1!
+#615764
+1p
+#620000
+0!
+#620811
+0p
+#625000
+1!
+#625764
+1p
+#630000
+0!
+#630811
+0p
+#635000
+1!
+#635764
+1p
+#640000
+0!
+#640811
+0p
+#645000
+1!
+#645764
+1p
+#650000
+0!
+#650811
+0p
+#655000
+1!
+#655764
+1p
+#660000
+0!
+#660811
+0p
+#665000
+1!
+#665764
+1p
+#670000
+0!
+#670811
+0p
+#675000
+1!
+#675764
+1p
+#680000
+0!
+#680811
+0p
+#685000
+1!
+#685764
+1p
+#690000
+0!
+#690811
+0p
+#695000
+1!
+#695764
+1p
+#700000
+0!
+#700811
+0p
+#705000
+1!
+#705764
+1p
+#710000
+0!
+#710811
+0p
+#715000
+1!
+#715764
+1p
+#720000
+0!
+#720811
+0p
+#725000
+1!
+#725764
+1p
+#730000
+0!
+#730811
+0p
+#735000
+1!
+#735764
+1p
+#740000
+0!
+#740811
+0p
+#745000
+1!
+#745764
+1p
+#750000
+0!
+#750811
+0p
+#755000
+1!
+#755764
+1p
+#760000
+0!
+#760811
+0p
+#765000
+1!
+#765764
+1p
+#770000
+0!
+#770811
+0p
+#775000
+1!
+#775764
+1p
+#780000
+0!
+#780811
+0p
+#785000
+1!
+#785764
+1p
+#790000
+0!
+#790811
+0p
+#795000
+1!
+#795764
+1p
+#800000
+0!
+#800811
+0p
+#805000
+1!
+#805764
+1p
+#810000
+0!
+#810811
+0p
+#815000
+1!
+#815764
+1p
+#820000
+0!
+#820811
+0p
+#825000
+1!
+#825764
+1p
+#830000
+0!
+#830811
+0p
+#835000
+1!
+#835764
+1p
+#840000
+0!
+#840811
+0p
+#845000
+1!
+#845764
+1p
+#850000
+0!
+#850811
+0p
+#855000
+1!
+#855764
+1p
+#860000
+0!
+#860811
+0p
+#865000
+1!
+#865764
+1p
+#870000
+0!
+#870811
+0p
+#875000
+1!
+#875764
+1p
+#880000
+0!
+#880811
+0p
+#885000
+1!
+#885764
+1p
+#890000
+0!
+#890811
+0p
+#895000
+1!
+#895764
+1p
+#900000
+0!
+#900811
+0p
+#905000
+1!
+#905764
+1p
+#910000
+0!
+#910811
+0p
+#915000
+1!
+#915764
+1p
+#920000
+0!
+#920811
+0p
+#925000
+1!
+#925764
+1p
+#930000
+0!
+#930811
+0p
+#935000
+1!
+#935764
+1p
+#940000
+0!
+#940811
+0p
+#945000
+1!
+#945764
+1p
+#950000
+0!
+#950811
+0p
+#955000
+1!
+#955764
+1p
+#960000
+0!
+#960811
+0p
+#965000
+1!
+#965764
+1p
+#970000
+0!
+#970811
+0p
+#975000
+1!
+#975764
+1p
+#980000
+0!
+#980811
+0p
+#985000
+1!
+#985764
+1p
+#990000
+0!
+#990811
+0p
+#995000
+1!
+#995764
+1p
+#1000000

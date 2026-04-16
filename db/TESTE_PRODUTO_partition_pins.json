@@ -1,0 +1,277 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "result1[31]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[30]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[29]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[28]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[27]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[26]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[25]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[24]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[23]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[22]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[21]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[20]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[19]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[18]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[17]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[16]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[15]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[14]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[13]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[12]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[11]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[10]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[9]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[8]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[7]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "result1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "reset",
+					"strict" : false
+				},
+				{
+					"name" : "on",
+					"strict" : false
+				},
+				{
+					"name" : "data1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[7]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[8]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[9]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[10]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[11]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[12]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[13]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[14]",
+					"strict" : false
+				},
+				{
+					"name" : "data1[15]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[7]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[8]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[9]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[10]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[11]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[12]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[13]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[14]",
+					"strict" : false
+				},
+				{
+					"name" : "luts1[15]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

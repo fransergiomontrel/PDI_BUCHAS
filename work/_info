@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/montrel/TESTE_PRODUTO
+vexecucao_produto
+Z1 2/home/montrel/TESTE_PRODUTO/simulation/questa/TESTE_PRODUTO.vo
+Z2 !s110 1776287927
+!i10b 1
+!s100 c^E42Q9nBHoI>mjLg`R643
+I>:FjR:bO1:hT;MfRAB`b?0
+R0
+Z3 w1776287067
+Z4 8/home/montrel/TESTE_PRODUTO/simulation/questa/TESTE_PRODUTO.vo
+Z5 F/home/montrel/TESTE_PRODUTO/simulation/questa/TESTE_PRODUTO.vo
+!i122 0
+L0 32 1178
+Z6 VDg1SIo80bB@j0V0VzS_@n1
+Z7 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z8 !s108 1776287927.000000
+!s107 /home/montrel/TESTE_PRODUTO/simulation/questa/TESTE_PRODUTO.vo|
+Z9 !s90 /home/montrel/TESTE_PRODUTO/simulation/questa/TESTE_PRODUTO.vo|
+!i113 0
+Z10 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z11 tCvgOpt 0
+vhard_block
+R1
+R2
+!i10b 1
+!s100 `;gMn@DZoo9TT<Q@n:UG:3
+I8>X6olZ?GPefb9e@d]:900
+R0
+R3
+R4
+R5
+!i122 0
+L0 1211 34
+R6
+R7
+r1
+!s85 0
+31
+R8
+Z12 !s107 /home/montrel/TESTE_PRODUTO/simulation/questa/TESTE_PRODUTO.vo|
+R9
+!i113 0
+R10
+R11

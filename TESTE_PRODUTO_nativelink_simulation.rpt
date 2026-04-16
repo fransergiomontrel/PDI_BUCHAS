@@ -1,0 +1,22 @@
+Info: Start Nativelink Simulation process
+
+========= EDA Simulation Settings =====================
+
+Sim Mode              :  Gate
+Family                :  max10
+Quartus root          :  /home/montrel/altera_lite/24.1std/quartus/linux64/
+Quartus sim root      :  /home/montrel/altera_lite/24.1std/quartus/eda/sim_lib
+Simulation Tool       :  questasim
+Simulation Language   :  verilog
+Simulation Mode       :  GUI
+Sim Output File       :  TESTE_PRODUTO.vo
+Sim SDF file          :  TESTE_PRODUTO__verilog.sdo
+Sim dir               :  simulation/questa
+
+=======================================================
+
+Info: Starting NativeLink simulation with Questasim software
+Sourced NativeLink script /home/montrel/altera_lite/24.1std/quartus/common/tcl/internal/nativelink/modelsim.tcl
+Warning: File TESTE_PRODUTO_run_msim_gate_verilog.do already exists - backing up current file as TESTE_PRODUTO_run_msim_gate_verilog.do.bak
+Info: Spawning QuestaSim Simulation software 
+Info: NativeLink simulation flow was successful

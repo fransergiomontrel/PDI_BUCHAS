@@ -1,0 +1,12 @@
+Power Analyzer Status : Successful - Thu Apr 16 14:41:37 2026
+Quartus Prime Version : 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+Revision Name : TESTE_PRODUTO
+Top-level Entity Name : execucao_produto
+Family : Cyclone IV E
+Device : EP4CE6E22C8
+Power Models : Final
+Total Thermal Power Dissipation : 68.70 mW
+Core Dynamic Thermal Power Dissipation : 0.00 mW
+Core Static Thermal Power Dissipation : 42.90 mW
+I/O Thermal Power Dissipation : 25.80 mW
+Power Estimation Confidence : Low: user provided insufficient toggle rate data

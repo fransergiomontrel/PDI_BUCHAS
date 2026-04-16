@@ -1,0 +1,1248 @@
+// Copyright (C) 2025  Altera Corporation. All rights reserved.
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and any partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, the Altera Quartus Prime License Agreement,
+// the Altera IP License Agreement, or other applicable license
+// agreement, including, without limitation, that your use is for
+// the sole purpose of programming logic devices manufactured by
+// Altera and sold by Altera or its authorized distributors.  Please
+// refer to the Altera Software License Subscription Agreements 
+// on the Quartus Prime software download page.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus Prime"
+// VERSION "Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition"
+
+// DATE "04/16/2026 14:49:24"
+
+// 
+// Device: Altera EP4CE6E22C8 Package TQFP144
+// 
+
+// 
+// This Verilog file should be used for Questa Intel FPGA (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module execucao_produto (
+	result1,
+	clk,
+	reset,
+	on,
+	data1,
+	luts1);
+output 	[31:0] result1;
+input 	clk;
+input 	reset;
+input 	on;
+input 	[15:0] data1;
+input 	[15:0] luts1;
+
+// Design Ports Information
+// result1[31]	=>  Location: PIN_33,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[30]	=>  Location: PIN_31,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[29]	=>  Location: PIN_44,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[28]	=>  Location: PIN_49,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[27]	=>  Location: PIN_103,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[26]	=>  Location: PIN_11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[25]	=>  Location: PIN_75,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[24]	=>  Location: PIN_76,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[23]	=>  Location: PIN_71,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[22]	=>  Location: PIN_43,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[21]	=>  Location: PIN_136,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[20]	=>  Location: PIN_124,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[19]	=>  Location: PIN_50,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[18]	=>  Location: PIN_125,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[17]	=>  Location: PIN_52,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[16]	=>  Location: PIN_83,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[15]	=>  Location: PIN_138,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[14]	=>  Location: PIN_126,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[13]	=>  Location: PIN_66,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[12]	=>  Location: PIN_73,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[11]	=>  Location: PIN_100,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[10]	=>  Location: PIN_72,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[9]	=>  Location: PIN_87,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[8]	=>  Location: PIN_133,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[7]	=>  Location: PIN_38,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[6]	=>  Location: PIN_120,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[5]	=>  Location: PIN_59,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[4]	=>  Location: PIN_121,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[3]	=>  Location: PIN_132,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[2]	=>  Location: PIN_60,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[1]	=>  Location: PIN_51,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// result1[0]	=>  Location: PIN_55,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// clk	=>  Location: PIN_58,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// reset	=>  Location: PIN_2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// on	=>  Location: PIN_80,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[0]	=>  Location: PIN_74,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[1]	=>  Location: PIN_84,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[2]	=>  Location: PIN_67,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[3]	=>  Location: PIN_46,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[4]	=>  Location: PIN_64,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[5]	=>  Location: PIN_112,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[6]	=>  Location: PIN_39,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[7]	=>  Location: PIN_86,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[8]	=>  Location: PIN_113,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[9]	=>  Location: PIN_30,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[10]	=>  Location: PIN_85,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[11]	=>  Location: PIN_98,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[12]	=>  Location: PIN_34,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[13]	=>  Location: PIN_28,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[14]	=>  Location: PIN_104,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// data1[15]	=>  Location: PIN_99,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[0]	=>  Location: PIN_53,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[1]	=>  Location: PIN_69,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[2]	=>  Location: PIN_129,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[3]	=>  Location: PIN_135,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[4]	=>  Location: PIN_119,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[5]	=>  Location: PIN_88,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[6]	=>  Location: PIN_89,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[7]	=>  Location: PIN_70,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[8]	=>  Location: PIN_127,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[9]	=>  Location: PIN_32,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[10]	=>  Location: PIN_128,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[11]	=>  Location: PIN_77,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[12]	=>  Location: PIN_65,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[13]	=>  Location: PIN_68,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[14]	=>  Location: PIN_54,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// luts1[15]	=>  Location: PIN_114,	 I/O Standard: 2.5 V,	 Current Strength: Default
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+// synopsys translate_off
+initial $sdf_annotate("TESTE_PRODUTO_v.sdo");
+// synopsys translate_on
+
+wire \inst|u_mult|auto_generated|mac_out2~0 ;
+wire \inst|u_mult|auto_generated|mac_out2~1 ;
+wire \inst|u_mult|auto_generated|mac_out2~2 ;
+wire \inst|u_mult|auto_generated|mac_out2~3 ;
+wire \result1[31]~output_o ;
+wire \result1[30]~output_o ;
+wire \result1[29]~output_o ;
+wire \result1[28]~output_o ;
+wire \result1[27]~output_o ;
+wire \result1[26]~output_o ;
+wire \result1[25]~output_o ;
+wire \result1[24]~output_o ;
+wire \result1[23]~output_o ;
+wire \result1[22]~output_o ;
+wire \result1[21]~output_o ;
+wire \result1[20]~output_o ;
+wire \result1[19]~output_o ;
+wire \result1[18]~output_o ;
+wire \result1[17]~output_o ;
+wire \result1[16]~output_o ;
+wire \result1[15]~output_o ;
+wire \result1[14]~output_o ;
+wire \result1[13]~output_o ;
+wire \result1[12]~output_o ;
+wire \result1[11]~output_o ;
+wire \result1[10]~output_o ;
+wire \result1[9]~output_o ;
+wire \result1[8]~output_o ;
+wire \result1[7]~output_o ;
+wire \result1[6]~output_o ;
+wire \result1[5]~output_o ;
+wire \result1[4]~output_o ;
+wire \result1[3]~output_o ;
+wire \result1[2]~output_o ;
+wire \result1[1]~output_o ;
+wire \result1[0]~output_o ;
+wire \clk~input_o ;
+wire \reset~input_o ;
+wire \on~input_o ;
+wire \inst|mult_clken~combout ;
+wire \data1[0]~input_o ;
+wire \data1[1]~input_o ;
+wire \data1[2]~input_o ;
+wire \data1[3]~input_o ;
+wire \data1[4]~input_o ;
+wire \data1[5]~input_o ;
+wire \data1[6]~input_o ;
+wire \data1[7]~input_o ;
+wire \data1[8]~input_o ;
+wire \data1[9]~input_o ;
+wire \data1[10]~input_o ;
+wire \data1[11]~input_o ;
+wire \data1[12]~input_o ;
+wire \data1[13]~input_o ;
+wire \data1[14]~input_o ;
+wire \data1[15]~input_o ;
+wire \luts1[0]~input_o ;
+wire \luts1[1]~input_o ;
+wire \luts1[2]~input_o ;
+wire \luts1[3]~input_o ;
+wire \luts1[4]~input_o ;
+wire \luts1[5]~input_o ;
+wire \luts1[6]~input_o ;
+wire \luts1[7]~input_o ;
+wire \luts1[8]~input_o ;
+wire \luts1[9]~input_o ;
+wire \luts1[10]~input_o ;
+wire \luts1[11]~input_o ;
+wire \luts1[12]~input_o ;
+wire \luts1[13]~input_o ;
+wire \luts1[14]~input_o ;
+wire \luts1[15]~input_o ;
+wire \inst|u_mult|auto_generated|mac_mult1~dataout ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT1 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT2 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT3 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT4 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT5 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT6 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT7 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT8 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT9 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT10 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT11 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT12 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT13 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT14 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT15 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT16 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT17 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT18 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT19 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT20 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT21 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT22 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT23 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT24 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT25 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT26 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT27 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT28 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT29 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT30 ;
+wire \inst|u_mult|auto_generated|mac_mult1~DATAOUT31 ;
+wire \inst|u_mult|auto_generated|mac_mult1~0 ;
+wire \inst|u_mult|auto_generated|mac_mult1~1 ;
+wire \inst|u_mult|auto_generated|mac_mult1~2 ;
+wire \inst|u_mult|auto_generated|mac_mult1~3 ;
+wire [31:0] \inst|u_mult|auto_generated|result ;
+
+wire [35:0] \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus ;
+wire [35:0] \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus ;
+
+assign \inst|u_mult|auto_generated|mac_out2~0  = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [0];
+assign \inst|u_mult|auto_generated|mac_out2~1  = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [1];
+assign \inst|u_mult|auto_generated|mac_out2~2  = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [2];
+assign \inst|u_mult|auto_generated|mac_out2~3  = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [3];
+assign \inst|u_mult|auto_generated|result [0] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [4];
+assign \inst|u_mult|auto_generated|result [1] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [5];
+assign \inst|u_mult|auto_generated|result [2] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [6];
+assign \inst|u_mult|auto_generated|result [3] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [7];
+assign \inst|u_mult|auto_generated|result [4] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [8];
+assign \inst|u_mult|auto_generated|result [5] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [9];
+assign \inst|u_mult|auto_generated|result [6] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [10];
+assign \inst|u_mult|auto_generated|result [7] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [11];
+assign \inst|u_mult|auto_generated|result [8] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [12];
+assign \inst|u_mult|auto_generated|result [9] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [13];
+assign \inst|u_mult|auto_generated|result [10] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [14];
+assign \inst|u_mult|auto_generated|result [11] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [15];
+assign \inst|u_mult|auto_generated|result [12] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [16];
+assign \inst|u_mult|auto_generated|result [13] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [17];
+assign \inst|u_mult|auto_generated|result [14] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [18];
+assign \inst|u_mult|auto_generated|result [15] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [19];
+assign \inst|u_mult|auto_generated|result [16] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [20];
+assign \inst|u_mult|auto_generated|result [17] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [21];
+assign \inst|u_mult|auto_generated|result [18] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [22];
+assign \inst|u_mult|auto_generated|result [19] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [23];
+assign \inst|u_mult|auto_generated|result [20] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [24];
+assign \inst|u_mult|auto_generated|result [21] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [25];
+assign \inst|u_mult|auto_generated|result [22] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [26];
+assign \inst|u_mult|auto_generated|result [23] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [27];
+assign \inst|u_mult|auto_generated|result [24] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [28];
+assign \inst|u_mult|auto_generated|result [25] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [29];
+assign \inst|u_mult|auto_generated|result [26] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [30];
+assign \inst|u_mult|auto_generated|result [27] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [31];
+assign \inst|u_mult|auto_generated|result [28] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [32];
+assign \inst|u_mult|auto_generated|result [29] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [33];
+assign \inst|u_mult|auto_generated|result [30] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [34];
+assign \inst|u_mult|auto_generated|result [31] = \inst|u_mult|auto_generated|mac_out2_DATAOUT_bus [35];
+
+assign \inst|u_mult|auto_generated|mac_mult1~0  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [0];
+assign \inst|u_mult|auto_generated|mac_mult1~1  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [1];
+assign \inst|u_mult|auto_generated|mac_mult1~2  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [2];
+assign \inst|u_mult|auto_generated|mac_mult1~3  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [3];
+assign \inst|u_mult|auto_generated|mac_mult1~dataout  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [4];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT1  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [5];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT2  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [6];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT3  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [7];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT4  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [8];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT5  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [9];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT6  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [10];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT7  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [11];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT8  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [12];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT9  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [13];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT10  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [14];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT11  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [15];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT12  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [16];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT13  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [17];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT14  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [18];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT15  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [19];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT16  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [20];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT17  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [21];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT18  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [22];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT19  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [23];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT20  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [24];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT21  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [25];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT22  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [26];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT23  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [27];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT24  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [28];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT25  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [29];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT26  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [30];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT27  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [31];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT28  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [32];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT29  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [33];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT30  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [34];
+assign \inst|u_mult|auto_generated|mac_mult1~DATAOUT31  = \inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus [35];
+
+hard_block auto_generated_inst(
+	.devpor(devpor),
+	.devclrn(devclrn),
+	.devoe(devoe));
+
+// Location: IOOBUF_X0_Y6_N23
+cycloneive_io_obuf \result1[31]~output (
+	.i(\inst|u_mult|auto_generated|result [31]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[31]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[31]~output .bus_hold = "false";
+defparam \result1[31]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X0_Y7_N2
+cycloneive_io_obuf \result1[30]~output (
+	.i(\inst|u_mult|auto_generated|result [30]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[30]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[30]~output .bus_hold = "false";
+defparam \result1[30]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X5_Y0_N16
+cycloneive_io_obuf \result1[29]~output (
+	.i(\inst|u_mult|auto_generated|result [29]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[29]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[29]~output .bus_hold = "false";
+defparam \result1[29]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X13_Y0_N16
+cycloneive_io_obuf \result1[28]~output (
+	.i(\inst|u_mult|auto_generated|result [28]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[28]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[28]~output .bus_hold = "false";
+defparam \result1[28]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X34_Y18_N16
+cycloneive_io_obuf \result1[27]~output (
+	.i(\inst|u_mult|auto_generated|result [27]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[27]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[27]~output .bus_hold = "false";
+defparam \result1[27]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X0_Y18_N23
+cycloneive_io_obuf \result1[26]~output (
+	.i(\inst|u_mult|auto_generated|result [26]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[26]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[26]~output .bus_hold = "false";
+defparam \result1[26]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X34_Y3_N23
+cycloneive_io_obuf \result1[25]~output (
+	.i(\inst|u_mult|auto_generated|result [25]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[25]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[25]~output .bus_hold = "false";
+defparam \result1[25]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X34_Y4_N23
+cycloneive_io_obuf \result1[24]~output (
+	.i(\inst|u_mult|auto_generated|result [24]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[24]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[24]~output .bus_hold = "false";
+defparam \result1[24]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X32_Y0_N16
+cycloneive_io_obuf \result1[23]~output (
+	.i(\inst|u_mult|auto_generated|result [23]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[23]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[23]~output .bus_hold = "false";
+defparam \result1[23]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X5_Y0_N23
+cycloneive_io_obuf \result1[22]~output (
+	.i(\inst|u_mult|auto_generated|result [22]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[22]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[22]~output .bus_hold = "false";
+defparam \result1[22]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X9_Y24_N9
+cycloneive_io_obuf \result1[21]~output (
+	.i(\inst|u_mult|auto_generated|result [21]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[21]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[21]~output .bus_hold = "false";
+defparam \result1[21]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X18_Y24_N16
+cycloneive_io_obuf \result1[20]~output (
+	.i(\inst|u_mult|auto_generated|result [20]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[20]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[20]~output .bus_hold = "false";
+defparam \result1[20]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X13_Y0_N2
+cycloneive_io_obuf \result1[19]~output (
+	.i(\inst|u_mult|auto_generated|result [19]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[19]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[19]~output .bus_hold = "false";
+defparam \result1[19]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X18_Y24_N23
+cycloneive_io_obuf \result1[18]~output (
+	.i(\inst|u_mult|auto_generated|result [18]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[18]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[18]~output .bus_hold = "false";
+defparam \result1[18]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X16_Y0_N9
+cycloneive_io_obuf \result1[17]~output (
+	.i(\inst|u_mult|auto_generated|result [17]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[17]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[17]~output .bus_hold = "false";
+defparam \result1[17]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X34_Y9_N23
+cycloneive_io_obuf \result1[16]~output (
+	.i(\inst|u_mult|auto_generated|result [16]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[16]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[16]~output .bus_hold = "false";
+defparam \result1[16]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X7_Y24_N9
+cycloneive_io_obuf \result1[15]~output (
+	.i(\inst|u_mult|auto_generated|result [15]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[15]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[15]~output .bus_hold = "false";
+defparam \result1[15]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X16_Y24_N2
+cycloneive_io_obuf \result1[14]~output (
+	.i(\inst|u_mult|auto_generated|result [14]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[14]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[14]~output .bus_hold = "false";
+defparam \result1[14]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X28_Y0_N2
+cycloneive_io_obuf \result1[13]~output (
+	.i(\inst|u_mult|auto_generated|result [13]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[13]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[13]~output .bus_hold = "false";
+defparam \result1[13]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X34_Y2_N23
+cycloneive_io_obuf \result1[12]~output (
+	.i(\inst|u_mult|auto_generated|result [12]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[12]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[12]~output .bus_hold = "false";
+defparam \result1[12]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X34_Y17_N2
+cycloneive_io_obuf \result1[11]~output (
+	.i(\inst|u_mult|auto_generated|result [11]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[11]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[11]~output .bus_hold = "false";
+defparam \result1[11]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X32_Y0_N9
+cycloneive_io_obuf \result1[10]~output (
+	.i(\inst|u_mult|auto_generated|result [10]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[10]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[10]~output .bus_hold = "false";
+defparam \result1[10]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X34_Y10_N9
+cycloneive_io_obuf \result1[9]~output (
+	.i(\inst|u_mult|auto_generated|result [9]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[9]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[9]~output .bus_hold = "false";
+defparam \result1[9]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X13_Y24_N23
+cycloneive_io_obuf \result1[8]~output (
+	.i(\inst|u_mult|auto_generated|result [8]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[8]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[8]~output .bus_hold = "false";
+defparam \result1[8]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X1_Y0_N23
+cycloneive_io_obuf \result1[7]~output (
+	.i(\inst|u_mult|auto_generated|result [7]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[7]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[7]~output .bus_hold = "false";
+defparam \result1[7]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X23_Y24_N9
+cycloneive_io_obuf \result1[6]~output (
+	.i(\inst|u_mult|auto_generated|result [6]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[6]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[6]~output .bus_hold = "false";
+defparam \result1[6]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X23_Y0_N16
+cycloneive_io_obuf \result1[5]~output (
+	.i(\inst|u_mult|auto_generated|result [5]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[5]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[5]~output .bus_hold = "false";
+defparam \result1[5]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X23_Y24_N16
+cycloneive_io_obuf \result1[4]~output (
+	.i(\inst|u_mult|auto_generated|result [4]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[4]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[4]~output .bus_hold = "false";
+defparam \result1[4]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X13_Y24_N16
+cycloneive_io_obuf \result1[3]~output (
+	.i(\inst|u_mult|auto_generated|result [3]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[3]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[3]~output .bus_hold = "false";
+defparam \result1[3]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X23_Y0_N9
+cycloneive_io_obuf \result1[2]~output (
+	.i(\inst|u_mult|auto_generated|result [2]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[2]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[2]~output .bus_hold = "false";
+defparam \result1[2]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X16_Y0_N23
+cycloneive_io_obuf \result1[1]~output (
+	.i(\inst|u_mult|auto_generated|result [1]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[1]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[1]~output .bus_hold = "false";
+defparam \result1[1]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X18_Y0_N16
+cycloneive_io_obuf \result1[0]~output (
+	.i(\inst|u_mult|auto_generated|result [0]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\result1[0]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \result1[0]~output .bus_hold = "false";
+defparam \result1[0]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOIBUF_X21_Y0_N8
+cycloneive_io_ibuf \clk~input (
+	.i(clk),
+	.ibar(gnd),
+	.o(\clk~input_o ));
+// synopsys translate_off
+defparam \clk~input .bus_hold = "false";
+defparam \clk~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y23_N8
+cycloneive_io_ibuf \reset~input (
+	.i(reset),
+	.ibar(gnd),
+	.o(\reset~input_o ));
+// synopsys translate_off
+defparam \reset~input .bus_hold = "false";
+defparam \reset~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y7_N8
+cycloneive_io_ibuf \on~input (
+	.i(on),
+	.ibar(gnd),
+	.o(\on~input_o ));
+// synopsys translate_off
+defparam \on~input .bus_hold = "false";
+defparam \on~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X21_Y8_N16
+cycloneive_lcell_comb \inst|mult_clken (
+// Equation(s):
+// \inst|mult_clken~combout  = (!\reset~input_o  & \on~input_o )
+
+	.dataa(\reset~input_o ),
+	.datab(gnd),
+	.datac(\on~input_o ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst|mult_clken~combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst|mult_clken .lut_mask = 16'h5050;
+defparam \inst|mult_clken .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y2_N15
+cycloneive_io_ibuf \data1[0]~input (
+	.i(data1[0]),
+	.ibar(gnd),
+	.o(\data1[0]~input_o ));
+// synopsys translate_off
+defparam \data1[0]~input .bus_hold = "false";
+defparam \data1[0]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y9_N15
+cycloneive_io_ibuf \data1[1]~input (
+	.i(data1[1]),
+	.ibar(gnd),
+	.o(\data1[1]~input_o ));
+// synopsys translate_off
+defparam \data1[1]~input .bus_hold = "false";
+defparam \data1[1]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X30_Y0_N22
+cycloneive_io_ibuf \data1[2]~input (
+	.i(data1[2]),
+	.ibar(gnd),
+	.o(\data1[2]~input_o ));
+// synopsys translate_off
+defparam \data1[2]~input .bus_hold = "false";
+defparam \data1[2]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X7_Y0_N1
+cycloneive_io_ibuf \data1[3]~input (
+	.i(data1[3]),
+	.ibar(gnd),
+	.o(\data1[3]~input_o ));
+// synopsys translate_off
+defparam \data1[3]~input .bus_hold = "false";
+defparam \data1[3]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X25_Y0_N1
+cycloneive_io_ibuf \data1[4]~input (
+	.i(data1[4]),
+	.ibar(gnd),
+	.o(\data1[4]~input_o ));
+// synopsys translate_off
+defparam \data1[4]~input .bus_hold = "false";
+defparam \data1[4]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X28_Y24_N1
+cycloneive_io_ibuf \data1[5]~input (
+	.i(data1[5]),
+	.ibar(gnd),
+	.o(\data1[5]~input_o ));
+// synopsys translate_off
+defparam \data1[5]~input .bus_hold = "false";
+defparam \data1[5]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X1_Y0_N15
+cycloneive_io_ibuf \data1[6]~input (
+	.i(data1[6]),
+	.ibar(gnd),
+	.o(\data1[6]~input_o ));
+// synopsys translate_off
+defparam \data1[6]~input .bus_hold = "false";
+defparam \data1[6]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y9_N1
+cycloneive_io_ibuf \data1[7]~input (
+	.i(data1[7]),
+	.ibar(gnd),
+	.o(\data1[7]~input_o ));
+// synopsys translate_off
+defparam \data1[7]~input .bus_hold = "false";
+defparam \data1[7]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X28_Y24_N8
+cycloneive_io_ibuf \data1[8]~input (
+	.i(data1[8]),
+	.ibar(gnd),
+	.o(\data1[8]~input_o ));
+// synopsys translate_off
+defparam \data1[8]~input .bus_hold = "false";
+defparam \data1[8]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y8_N15
+cycloneive_io_ibuf \data1[9]~input (
+	.i(data1[9]),
+	.ibar(gnd),
+	.o(\data1[9]~input_o ));
+// synopsys translate_off
+defparam \data1[9]~input .bus_hold = "false";
+defparam \data1[9]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y9_N8
+cycloneive_io_ibuf \data1[10]~input (
+	.i(data1[10]),
+	.ibar(gnd),
+	.o(\data1[10]~input_o ));
+// synopsys translate_off
+defparam \data1[10]~input .bus_hold = "false";
+defparam \data1[10]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y17_N22
+cycloneive_io_ibuf \data1[11]~input (
+	.i(data1[11]),
+	.ibar(gnd),
+	.o(\data1[11]~input_o ));
+// synopsys translate_off
+defparam \data1[11]~input .bus_hold = "false";
+defparam \data1[11]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y5_N15
+cycloneive_io_ibuf \data1[12]~input (
+	.i(data1[12]),
+	.ibar(gnd),
+	.o(\data1[12]~input_o ));
+// synopsys translate_off
+defparam \data1[12]~input .bus_hold = "false";
+defparam \data1[12]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y9_N8
+cycloneive_io_ibuf \data1[13]~input (
+	.i(data1[13]),
+	.ibar(gnd),
+	.o(\data1[13]~input_o ));
+// synopsys translate_off
+defparam \data1[13]~input .bus_hold = "false";
+defparam \data1[13]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y18_N1
+cycloneive_io_ibuf \data1[14]~input (
+	.i(data1[14]),
+	.ibar(gnd),
+	.o(\data1[14]~input_o ));
+// synopsys translate_off
+defparam \data1[14]~input .bus_hold = "false";
+defparam \data1[14]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y17_N15
+cycloneive_io_ibuf \data1[15]~input (
+	.i(data1[15]),
+	.ibar(gnd),
+	.o(\data1[15]~input_o ));
+// synopsys translate_off
+defparam \data1[15]~input .bus_hold = "false";
+defparam \data1[15]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X16_Y0_N1
+cycloneive_io_ibuf \luts1[0]~input (
+	.i(luts1[0]),
+	.ibar(gnd),
+	.o(\luts1[0]~input_o ));
+// synopsys translate_off
+defparam \luts1[0]~input .bus_hold = "false";
+defparam \luts1[0]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X30_Y0_N1
+cycloneive_io_ibuf \luts1[1]~input (
+	.i(luts1[1]),
+	.ibar(gnd),
+	.o(\luts1[1]~input_o ));
+// synopsys translate_off
+defparam \luts1[1]~input .bus_hold = "false";
+defparam \luts1[1]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X16_Y24_N22
+cycloneive_io_ibuf \luts1[2]~input (
+	.i(luts1[2]),
+	.ibar(gnd),
+	.o(\luts1[2]~input_o ));
+// synopsys translate_off
+defparam \luts1[2]~input .bus_hold = "false";
+defparam \luts1[2]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X11_Y24_N15
+cycloneive_io_ibuf \luts1[3]~input (
+	.i(luts1[3]),
+	.ibar(gnd),
+	.o(\luts1[3]~input_o ));
+// synopsys translate_off
+defparam \luts1[3]~input .bus_hold = "false";
+defparam \luts1[3]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X23_Y24_N1
+cycloneive_io_ibuf \luts1[4]~input (
+	.i(luts1[4]),
+	.ibar(gnd),
+	.o(\luts1[4]~input_o ));
+// synopsys translate_off
+defparam \luts1[4]~input .bus_hold = "false";
+defparam \luts1[4]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y12_N22
+cycloneive_io_ibuf \luts1[5]~input (
+	.i(luts1[5]),
+	.ibar(gnd),
+	.o(\luts1[5]~input_o ));
+// synopsys translate_off
+defparam \luts1[5]~input .bus_hold = "false";
+defparam \luts1[5]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y12_N15
+cycloneive_io_ibuf \luts1[6]~input (
+	.i(luts1[6]),
+	.ibar(gnd),
+	.o(\luts1[6]~input_o ));
+// synopsys translate_off
+defparam \luts1[6]~input .bus_hold = "false";
+defparam \luts1[6]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X32_Y0_N22
+cycloneive_io_ibuf \luts1[7]~input (
+	.i(luts1[7]),
+	.ibar(gnd),
+	.o(\luts1[7]~input_o ));
+// synopsys translate_off
+defparam \luts1[7]~input .bus_hold = "false";
+defparam \luts1[7]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X16_Y24_N8
+cycloneive_io_ibuf \luts1[8]~input (
+	.i(luts1[8]),
+	.ibar(gnd),
+	.o(\luts1[8]~input_o ));
+// synopsys translate_off
+defparam \luts1[8]~input .bus_hold = "false";
+defparam \luts1[8]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y6_N15
+cycloneive_io_ibuf \luts1[9]~input (
+	.i(luts1[9]),
+	.ibar(gnd),
+	.o(\luts1[9]~input_o ));
+// synopsys translate_off
+defparam \luts1[9]~input .bus_hold = "false";
+defparam \luts1[9]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X16_Y24_N15
+cycloneive_io_ibuf \luts1[10]~input (
+	.i(luts1[10]),
+	.ibar(gnd),
+	.o(\luts1[10]~input_o ));
+// synopsys translate_off
+defparam \luts1[10]~input .bus_hold = "false";
+defparam \luts1[10]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y4_N15
+cycloneive_io_ibuf \luts1[11]~input (
+	.i(luts1[11]),
+	.ibar(gnd),
+	.o(\luts1[11]~input_o ));
+// synopsys translate_off
+defparam \luts1[11]~input .bus_hold = "false";
+defparam \luts1[11]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X28_Y0_N22
+cycloneive_io_ibuf \luts1[12]~input (
+	.i(luts1[12]),
+	.ibar(gnd),
+	.o(\luts1[12]~input_o ));
+// synopsys translate_off
+defparam \luts1[12]~input .bus_hold = "false";
+defparam \luts1[12]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X30_Y0_N8
+cycloneive_io_ibuf \luts1[13]~input (
+	.i(luts1[13]),
+	.ibar(gnd),
+	.o(\luts1[13]~input_o ));
+// synopsys translate_off
+defparam \luts1[13]~input .bus_hold = "false";
+defparam \luts1[13]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X18_Y0_N22
+cycloneive_io_ibuf \luts1[14]~input (
+	.i(luts1[14]),
+	.ibar(gnd),
+	.o(\luts1[14]~input_o ));
+// synopsys translate_off
+defparam \luts1[14]~input .bus_hold = "false";
+defparam \luts1[14]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X28_Y24_N15
+cycloneive_io_ibuf \luts1[15]~input (
+	.i(luts1[15]),
+	.ibar(gnd),
+	.o(\luts1[15]~input_o ));
+// synopsys translate_off
+defparam \luts1[15]~input .bus_hold = "false";
+defparam \luts1[15]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: DSPMULT_X20_Y8_N0
+cycloneive_mac_mult \inst|u_mult|auto_generated|mac_mult1 (
+	.signa(gnd),
+	.signb(gnd),
+	.clk(gnd),
+	.aclr(gnd),
+	.ena(vcc),
+	.dataa({\data1[15]~input_o ,\data1[14]~input_o ,\data1[13]~input_o ,\data1[12]~input_o ,\data1[11]~input_o ,\data1[10]~input_o ,\data1[9]~input_o ,\data1[8]~input_o ,\data1[7]~input_o ,\data1[6]~input_o ,\data1[5]~input_o ,\data1[4]~input_o ,\data1[3]~input_o ,
+\data1[2]~input_o ,\data1[1]~input_o ,\data1[0]~input_o ,gnd,gnd}),
+	.datab({\luts1[15]~input_o ,\luts1[14]~input_o ,\luts1[13]~input_o ,\luts1[12]~input_o ,\luts1[11]~input_o ,\luts1[10]~input_o ,\luts1[9]~input_o ,\luts1[8]~input_o ,\luts1[7]~input_o ,\luts1[6]~input_o ,\luts1[5]~input_o ,\luts1[4]~input_o ,\luts1[3]~input_o ,
+\luts1[2]~input_o ,\luts1[1]~input_o ,\luts1[0]~input_o ,gnd,gnd}),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.dataout(\inst|u_mult|auto_generated|mac_mult1_DATAOUT_bus ));
+// synopsys translate_off
+defparam \inst|u_mult|auto_generated|mac_mult1 .dataa_clock = "none";
+defparam \inst|u_mult|auto_generated|mac_mult1 .dataa_width = 18;
+defparam \inst|u_mult|auto_generated|mac_mult1 .datab_clock = "none";
+defparam \inst|u_mult|auto_generated|mac_mult1 .datab_width = 18;
+defparam \inst|u_mult|auto_generated|mac_mult1 .signa_clock = "none";
+defparam \inst|u_mult|auto_generated|mac_mult1 .signb_clock = "none";
+// synopsys translate_on
+
+// Location: DSPOUT_X20_Y8_N2
+cycloneive_mac_out \inst|u_mult|auto_generated|mac_out2 (
+	.clk(\clk~input_o ),
+	.aclr(\reset~input_o ),
+	.ena(\inst|mult_clken~combout ),
+	.dataa({\inst|u_mult|auto_generated|mac_mult1~DATAOUT31 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT30 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT29 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT28 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT27 ,
+\inst|u_mult|auto_generated|mac_mult1~DATAOUT26 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT25 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT24 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT23 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT22 ,
+\inst|u_mult|auto_generated|mac_mult1~DATAOUT21 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT20 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT19 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT18 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT17 ,
+\inst|u_mult|auto_generated|mac_mult1~DATAOUT16 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT15 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT14 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT13 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT12 ,
+\inst|u_mult|auto_generated|mac_mult1~DATAOUT11 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT10 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT9 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT8 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT7 ,
+\inst|u_mult|auto_generated|mac_mult1~DATAOUT6 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT5 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT4 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT3 ,\inst|u_mult|auto_generated|mac_mult1~DATAOUT2 ,
+\inst|u_mult|auto_generated|mac_mult1~DATAOUT1 ,\inst|u_mult|auto_generated|mac_mult1~dataout ,\inst|u_mult|auto_generated|mac_mult1~3 ,\inst|u_mult|auto_generated|mac_mult1~2 ,\inst|u_mult|auto_generated|mac_mult1~1 ,\inst|u_mult|auto_generated|mac_mult1~0 }),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.dataout(\inst|u_mult|auto_generated|mac_out2_DATAOUT_bus ));
+// synopsys translate_off
+defparam \inst|u_mult|auto_generated|mac_out2 .dataa_width = 36;
+defparam \inst|u_mult|auto_generated|mac_out2 .output_clock = "0";
+// synopsys translate_on
+
+assign result1[31] = \result1[31]~output_o ;
+
+assign result1[30] = \result1[30]~output_o ;
+
+assign result1[29] = \result1[29]~output_o ;
+
+assign result1[28] = \result1[28]~output_o ;
+
+assign result1[27] = \result1[27]~output_o ;
+
+assign result1[26] = \result1[26]~output_o ;
+
+assign result1[25] = \result1[25]~output_o ;
+
+assign result1[24] = \result1[24]~output_o ;
+
+assign result1[23] = \result1[23]~output_o ;
+
+assign result1[22] = \result1[22]~output_o ;
+
+assign result1[21] = \result1[21]~output_o ;
+
+assign result1[20] = \result1[20]~output_o ;
+
+assign result1[19] = \result1[19]~output_o ;
+
+assign result1[18] = \result1[18]~output_o ;
+
+assign result1[17] = \result1[17]~output_o ;
+
+assign result1[16] = \result1[16]~output_o ;
+
+assign result1[15] = \result1[15]~output_o ;
+
+assign result1[14] = \result1[14]~output_o ;
+
+assign result1[13] = \result1[13]~output_o ;
+
+assign result1[12] = \result1[12]~output_o ;
+
+assign result1[11] = \result1[11]~output_o ;
+
+assign result1[10] = \result1[10]~output_o ;
+
+assign result1[9] = \result1[9]~output_o ;
+
+assign result1[8] = \result1[8]~output_o ;
+
+assign result1[7] = \result1[7]~output_o ;
+
+assign result1[6] = \result1[6]~output_o ;
+
+assign result1[5] = \result1[5]~output_o ;
+
+assign result1[4] = \result1[4]~output_o ;
+
+assign result1[3] = \result1[3]~output_o ;
+
+assign result1[2] = \result1[2]~output_o ;
+
+assign result1[1] = \result1[1]~output_o ;
+
+assign result1[0] = \result1[0]~output_o ;
+
+endmodule
+
+module hard_block (
+
+	devpor,
+	devclrn,
+	devoe);
+
+// Design Ports Information
+// ~ALTERA_ASDO_DATA1~	=>  Location: PIN_6,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// ~ALTERA_FLASH_nCE_nCSO~	=>  Location: PIN_8,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// ~ALTERA_DCLK~	=>  Location: PIN_12,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// ~ALTERA_DATA0~	=>  Location: PIN_13,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// ~ALTERA_nCEO~	=>  Location: PIN_101,	 I/O Standard: 2.5 V,	 Current Strength: 8mA
+
+input 	devpor;
+input 	devclrn;
+input 	devoe;
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+wire \~ALTERA_ASDO_DATA1~~padout ;
+wire \~ALTERA_FLASH_nCE_nCSO~~padout ;
+wire \~ALTERA_DATA0~~padout ;
+wire \~ALTERA_ASDO_DATA1~~ibuf_o ;
+wire \~ALTERA_FLASH_nCE_nCSO~~ibuf_o ;
+wire \~ALTERA_DATA0~~ibuf_o ;
+
+
+endmodule
